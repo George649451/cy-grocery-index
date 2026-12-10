@@ -39,3 +39,8 @@ date,source,ok,detail
 2026-12-07,water_limassol,1,"7 components, 0 changed"
 2026-12-07,water_larnaca,1,"10 components, 0 changed"
 2026-12-07,water_famagusta,1,"6 components, 0 changed"
+2026-12-10,eac_tariff,1,unchanged: energy 17.89 + network 3.93 cent/kWh
+2026-12-10,eac_fuel_adjustment,1,"12 months on page, 0 new; latest 2026-12: fuel €983.33/MT, revised adjustment 9.6314 cent/kWh"
+2026-12-10,water_limassol,1,"7 components, 0 changed"
+2026-12-10,water_larnaca,1,"10 components, 0 changed"
+2026-12-10,water_famagusta,0,marker not found: 'Water rates for the Municipal District of Paralimni'
